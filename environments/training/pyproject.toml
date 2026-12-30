@@ -9,7 +9,7 @@ dependencies = [
     "triton==3.9.0+gitb7ddcf86",
     "grain==0.2.18",
     "datasets>=3.6.0,<4.8.0",
-    "pyarrow<26",
+    "pyarrow<27",
     "tensorboard",
     "wandb",
     "tokenizers>=0.22.0,<=0.23.0",
